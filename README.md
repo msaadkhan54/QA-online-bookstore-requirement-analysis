@@ -2,7 +2,7 @@
 
 **Author:** Muhammad Saad Khan  
 **Track:** QA Internship (Manual + Automation)  
-**Deliverable Document:** [`Online_Book_Store_Requirement_Analysis_Muhammad_Saad_Khan.docx`](./Online_Book_Store_Requirement_Analysis.docx)
+**Deliverable Document:** [`Online_Book_Store_Requirement_Analysis.docx`](./Online_Book_Store_Requirement_Analysis.docx)
 
 ---
 
